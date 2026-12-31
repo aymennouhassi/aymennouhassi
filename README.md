@@ -7,7 +7,7 @@ Python (pandas, scikit-learn, FastAPI) · SQL · Machine learning · Optimisatio
 
 ## Projets
 - **[Planification du bloc opératoire et des lits](https://github.com/aymennouhassi/optimisation-bloc-operatoire-lits)** : prédiction de durées par ML, optimisation multi-critères, replanification dynamique, interface web.
-- - **[Applications d'IA générative](https://github.com/aymennouhassi/ai-engineering-projects)** : 10 applications LLM testées (RAG, agents, extraction de factures, garde-fous), réalisées avec l'aide d'un assistant IA.
+- **[Applications d'IA générative](https://github.com/aymennouhassi/ai-engineering-projects)** : 10 applications LLM testées (RAG, agents, extraction de factures, garde-fous), réalisées avec l'aide d'un assistant IA.
 
 ## Me contacter
 - E-mail : aymennouhassi4@gmail.com
